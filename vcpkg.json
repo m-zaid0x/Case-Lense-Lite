@@ -1,0 +1,13 @@
+{
+  "name": "caselens-lite",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "nlohmann-json",
+    "sqlite3",
+    "cli11",
+    "vincentlaucsb-csv-parser",
+    "date",
+    "gtest"
+  ],
+  "builtin-baseline": "277978ad2eddc3b05ecf288dcd33071968cd2f79"
+}

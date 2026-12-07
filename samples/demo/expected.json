@@ -1,0 +1,23 @@
+{
+  "data_classification": "synthetic",
+  "accepted_records": 11,
+  "events": 11,
+  "observations": 0,
+  "rejected_records": 0,
+  "findings": {
+    "R01": 1,
+    "R02": 1,
+    "R03": 0,
+    "R06": 1,
+    "R07": 1,
+    "R08": 1,
+    "IOC": 1
+  },
+  "total_findings": 6,
+  "note": "No malicious action is executed. Indicators and findings are synthetic teaching examples.",
+  "severity_counts": {
+    "low": 0,
+    "medium": 4,
+    "high": 2
+  }
+}

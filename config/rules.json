@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "rule_pack_version": "1.0.0",
+  "enabled_rules": [
+    "R01",
+    "R02",
+    "R03",
+    "R06",
+    "R07",
+    "R08"
+  ],
+  "office_images": [
+    "winword.exe",
+    "excel.exe",
+    "powerpnt.exe",
+    "outlook.exe"
+  ],
+  "shell_images": [
+    "powershell.exe",
+    "pwsh.exe",
+    "cmd.exe",
+    "wscript.exe",
+    "cscript.exe",
+    "mshta.exe"
+  ],
+  "script_hosts": [
+    "powershell.exe",
+    "pwsh.exe",
+    "wscript.exe",
+    "cscript.exe",
+    "mshta.exe"
+  ],
+  "script_extensions": [
+    ".ps1",
+    ".vbs",
+    ".js",
+    ".hta",
+    ".bat",
+    ".cmd"
+  ],
+  "encoded_switches": [
+    "-enc",
+    "-encodedcommand"
+  ],
+  "writable_prefixes": [
+    "c:\\users\\<user>\\appdata\\local\\temp\\",
+    "c:\\users\\<user>\\downloads\\",
+    "c:\\users\\public\\",
+    "c:\\windows\\temp\\"
+  ],
+  "failed_threshold": 5,
+  "failed_window_seconds": 300,
+  "success_after_seconds": 600,
+  "network_after_seconds": 120,
+  "pid_fallback_seconds": 120,
+  "max_records": 100000,
+  "max_file_bytes": 52428800,
+  "max_package_bytes": 209715200,
+  "max_record_bytes": 262144,
+  "max_diagnostics": 1000
+}

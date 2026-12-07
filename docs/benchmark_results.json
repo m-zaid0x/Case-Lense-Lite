@@ -1,0 +1,60 @@
+﻿{
+    "generated_utc":  "2026-12-05T09:44:33Z",
+    "machine":  {
+                    "cpu":  "AMD Ryzen 5 PRO 7530U with Radeon Graphics     ",
+                    "physical_memory_bytes":  16442781696,
+                    "os":  "Microsoft Windows 11 Pro 10.0.26300",
+                    "powershell":  "5.1.26100.9818",
+                    "build_configuration":  "Release"
+                },
+    "dataset":  {
+                    "records":  50000,
+                    "process_records":  30000,
+                    "network_records":  15000,
+                    "logon_records":  5000,
+                    "process_file_bytes":  4350785,
+                    "network_file_bytes":  1928131,
+                    "logon_file_bytes":  352890,
+                    "total_source_bytes":  6631806,
+                    "package":  "D:\\Case Lense Lite\\build\\benchmark\\package"
+                },
+    "runs":  [
+                 {
+                     "run":  1,
+                     "temperature":  "cold",
+                     "import_seconds":  11.0988,
+                     "analyze_seconds":  1.223,
+                     "total_seconds":  12.3218,
+                     "import_peak_bytes":  81260544,
+                     "analyze_peak_bytes":  233279488,
+                     "peak_bytes":  233279488
+                 },
+                 {
+                     "run":  2,
+                     "temperature":  "warm",
+                     "import_seconds":  12.1338,
+                     "analyze_seconds":  1.1732,
+                     "total_seconds":  13.307,
+                     "import_peak_bytes":  81428480,
+                     "analyze_peak_bytes":  233283584,
+                     "peak_bytes":  233283584
+                 },
+                 {
+                     "run":  3,
+                     "temperature":  "warm",
+                     "import_seconds":  12.2168,
+                     "analyze_seconds":  1.2281,
+                     "total_seconds":  13.4449,
+                     "import_peak_bytes":  81383424,
+                     "analyze_peak_bytes":  233205760,
+                     "peak_bytes":  233205760
+                 }
+             ],
+    "median_total_seconds":  13.307,
+    "slowest_total_seconds":  13.4449,
+    "peak_bytes":  233283584,
+    "threshold_seconds":  60,
+    "threshold_bytes":  536870912,
+    "within_time":  true,
+    "within_memory":  true
+}

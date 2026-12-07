@@ -1,0 +1,3 @@
+timestamp,host,process_guid,process_id,image,destination_ip,destination_port,protocol,destination_domain
+2026-01-15T10:01:20Z,LAB-PC,p-ps,200,powershell.exe,192.0.2.10,443,tcp,lab.example
+2026-01-15T10:02:10Z,LAB-PC,p-browser,300,browser.exe,192.0.2.20,443,tcp,normal.example

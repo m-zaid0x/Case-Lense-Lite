@@ -1,0 +1,4 @@
+timestamp,host,user,process_guid,process_id,parent_process_guid,parent_process_id,image,parent_image,command_line,sha256
+2026-01-15T10:00:00Z,LAB-PC,LAB\student,p-word,100,,,C:\Program Files\Office\winword.exe,,winword.exe sample.docx,
+2026-01-15T10:01:00Z,LAB-PC,LAB\student,p-ps,200,p-word,100,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe,C:\Program Files\Office\winword.exe,powershell.exe -EncodedCommand VwByAGkAdABlAC0ATwB1AHQAcAB1AHQAIAAnAEwAYQBiACcA,
+2026-01-15T10:02:00Z,LAB-PC,LAB\student,p-browser,300,,,C:\Program Files\Browser\browser.exe,,browser.exe,

@@ -1,0 +1,29 @@
+# Build and IDE output
+/build/
+/.vs/
+/out/
+/cmake-build-*/
+
+# vcpkg checkouts and installed dependencies
+/vcpkg/
+/vcpkg_installed/
+
+# Local case data and generated evidence
+/cases/
+*.case
+
+# Generated release packages and binaries
+/dist/
+*.zip
+*.zip.sha256
+
+# User and editor files
+*.user
+*.suo
+*.VC.db
+.vscode/
+.idea/
+
+# Operating system files
+Thumbs.db
+Desktop.ini

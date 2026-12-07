@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "package_id": "SYNTHETIC-DEMO-001",
+  "data_classification": "synthetic",
+  "artifacts": [
+    {
+      "path": "processes.csv",
+      "category": "process",
+      "format": "csv",
+      "source_tool": "CaseLens synthetic fixture"
+    },
+    {
+      "path": "network.csv",
+      "category": "network",
+      "format": "csv",
+      "source_tool": "CaseLens synthetic fixture"
+    },
+    {
+      "path": "logons.csv",
+      "category": "logon",
+      "format": "csv",
+      "source_tool": "CaseLens synthetic fixture"
+    }
+  ]
+}

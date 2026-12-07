@@ -1,0 +1,7 @@
+timestamp,host,user,outcome,source_ip,logon_type
+2026-01-15T10:10:00Z,LAB-PC,LAB\testuser,failure,192.0.2.50,network
+2026-01-15T10:11:00Z,LAB-PC,LAB\testuser,failure,192.0.2.50,network
+2026-01-15T10:12:00Z,LAB-PC,LAB\testuser,failure,192.0.2.50,network
+2026-01-15T10:13:00Z,LAB-PC,LAB\testuser,failure,192.0.2.50,network
+2026-01-15T10:14:00Z,LAB-PC,LAB\testuser,failure,192.0.2.50,network
+2026-01-15T10:15:00Z,LAB-PC,LAB\testuser,success,192.0.2.50,network
