@@ -582,8 +582,4 @@ file to a GitHub Release instead of committing build artifacts.
 
 ## License
 
-No project license has been selected in this repository. Add a `LICENSE` file
-before public distribution and review all dependency licenses. Third-party
-notices for packaged builds are generated in `THIRD_PARTY_NOTICES.txt` by
-`tools/package-release.ps1`; do not imply redistribution rights until those
-licenses have been reviewed.
+No project license has been selected in this repository. 
